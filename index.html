@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>语音快记 - 隐私政策</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2E7D32;
+            font-size: 28px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        h2 {
+            color: #333;
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+        }
+        h3 {
+            color: #555;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background: #E8F5E9;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #4CAF50;
+            margin: 20px 0;
+        }
+        .contact {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        .contact h3 {
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 12px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>语音快记 隐私政策</h1>
+        <p class="subtitle">更新日期：2026年4月21日 | 生效日期：2026年4月21日</p>
+
+        <div class="highlight">
+            <strong>核心承诺：</strong>语音快记高度重视用户隐私保护，所有记账数据默认仅存储在您的设备本地，我们不会收集、存储或上传您的任何个人财务信息。
+        </div>
+
+        <h2>1. 开发者信息</h2>
+        <ul>
+            <li><strong>应用名称：</strong>语音快记</li>
+            <li><strong>开发者：</strong>成都市温江区昊飞软件开发工作室</li>
+            <li><strong>联系方式：</strong>haofei.dev@qq.com</li>
+            <li><strong>应用版本：</strong>1.0.0</li>
+        </ul>
+
+        <h2>2. 数据存储原则</h2>
+        <p>语音快记采用<strong>本地优先</strong>的数据存储策略：</p>
+        <ul>
+            <li>所有记账记录、分类数据、统计数据均保存在您的手机本地数据库中</li>
+            <li>默认情况下，数据不会上传到任何云端服务器</li>
+            <li>卸载应用将删除所有本地数据（除非您已手动导出备份）</li>
+            <li>未来版本将提供可选的云端同步功能（需用户主动登录并授权）</li>
+        </ul>
+
+        <h2>3. 权限使用说明</h2>
+        <p>本应用需要以下权限来提供核心功能：</p>
+        <table>
+            <tr>
+                <th>权限名称</th>
+                <th>使用目的</th>
+                <th>是否必须</th>
+            </tr>
+            <tr>
+                <td>麦克风 (RECORD_AUDIO)</td>
+                <td>用于语音输入记账，将语音转换为文字。录音仅用于实时识别，不会保存或上传录音文件。</td>
+                <td>是（核心功能）</td>
+            </tr>
+            <tr>
+                <td>存储空间 (WRITE/READ_EXTERNAL_STORAGE)</td>
+                <td>用于数据导出（Excel/CSV备份）、导入历史数据、保存临时录音文件。</td>
+                <td>是</td>
+            </tr>
+            <tr>
+                <td>网络访问 (INTERNET)</td>
+                <td>仅用于调用百度语音识别API进行语音转文字，不会上传用户的记账数据。</td>
+                <td>是（语音功能）</td>
+            </tr>
+            <tr>
+                <td>网络状态 (ACCESS_NETWORK_STATE)</td>
+                <td>检测网络连接状态，在网络不可用时提示用户。</td>
+                <td>否</td>
+            </tr>
+        </table>
+
+        <h2>4. 第三方服务</h2>
+        <p>本应用使用了以下第三方服务：</p>
+        <ul>
+            <li><strong>百度语音识别API：</strong>用于将语音转换为文字。发送给百度的数据仅包含语音流，不包含任何记账内容或个人信息。</li>
+            <li><strong>百度语音合成API：</strong>用于语音反馈功能。</li>
+        </ul>
+        <p>以上服务均受百度公司隐私政策约束，详见 <a href="https://privacy.baidu.com/" target="_blank">百度隐私政策</a>。</p>
+
+        <h2>5. 用户数据管理</h2>
+        <h3>5.1 数据导出</h3>
+        <p>您可以随时将数据导出为Excel或CSV格式，导出文件保存在您指定的位置。</p>
+
+        <h3>5.2 数据删除</h3>
+        <p>您可以通过以下方式删除数据：</p>
+        <ul>
+            <li>在应用内删除单条记账记录</li>
+            <li>在"设置-数据管理"中清空所有数据</li>
+            <li>卸载应用（将删除所有本地数据）</li>
+        </ul>
+
+        <h3>5.3 账号注销</h3>
+        <p>本应用支持游客模式，不强制注册账号。如您注册了账号，可通过邮件联系开发者申请注销账号及相关数据。</p>
+
+        <h2>6. 儿童隐私保护</h2>
+        <p>本应用不面向14周岁以下儿童提供服务。如果我们发现收集了儿童的个人信息，将立即删除相关数据。</p>
+
+        <h2>7. 隐私政策更新</h2>
+        <p>我们可能会不时更新本隐私政策。更新后的政策将在应用内和本页面同步更新，重大变更会主动提示用户。</p>
+
+        <h2>8. 用户权利</h2>
+        <p>根据相关法律法规，您对个人信息享有以下权利：</p>
+        <ul>
+            <li>知情权：了解我们如何收集、使用您的数据</li>
+            <li>访问权：查看您存储在本应用中的数据</li>
+            <li>更正权：修改不准确的记账数据</li>
+            <li>删除权：删除您的所有数据</li>
+            <li>撤回同意权：撤回对权限的授权（可能影响功能使用）</li>
+        </ul>
+
+        <div class="contact">
+            <h3>9. 联系我们</h3>
+            <p>如您对本隐私政策有任何疑问、意见或投诉，请通过以下方式联系我们：</p>
+            <ul>
+                <li><strong>开发者：</strong>成都市温江区昊飞软件开发工作室</li>
+                <li><strong>电子邮箱：</strong>haofei.dev@qq.com</li>
+                <li><strong>反馈地址：</strong>应用内"设置-关于我们-意见反馈"</li>
+            </ul>
+            <p>我们将在收到您的反馈后15个工作日内给予回复。</p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 成都市温江区昊飞软件开发工作室 版权所有</p>
+            <p>本隐私政策最终解释权归开发者所有</p>
+        </div>
+    </div>
+</body>
+</html>
